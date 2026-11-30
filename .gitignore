@@ -1,0 +1,7 @@
+# build output (compiled mod, response file with local paths)
+build/
+
+# logs / editor files
+*.log
+.vs/
+.vscode/
